@@ -1,0 +1,350 @@
+{
+  "metas": [
+    {
+      "id": "tt1832382",
+      "type": "movie",
+      "name": "A Separation",
+      "poster": "https://images.metahub.space/poster/small/tt1832382/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1832382/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1832382/img",
+      "releaseInfo": "2011",
+      "imdbRating": "8.3",
+      "runtime": "123 min",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A married couple have to decide whether to improve their daughter's life by moving abroad or to stay in Iran and look after a deteriorating parent with Alzheimer's disease."
+    },
+    {
+      "id": "tt0118849",
+      "type": "movie",
+      "name": "Children of Heaven",
+      "poster": "https://images.metahub.space/poster/small/tt0118849/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0118849/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0118849/img",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "runtime": "88 min",
+      "genres": [
+        "Drama",
+        "Family",
+        "Sport"
+      ],
+      "description": "After a boy loses his sister's pair of shoes, he goes on a series of adventures in order to find them. When he can't, he tries a new way to \"win\" a new pair."
+    },
+    {
+      "id": "tt2331143",
+      "type": "movie",
+      "name": "Like Father, Like Son",
+      "poster": "https://images.metahub.space/poster/small/tt2331143/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2331143/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2331143/img",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "runtime": "120 min",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Ryota is a successful workaholic businessman. When he learns that his biological son was switched with another boy after birth, he faces the difficult decision to choose his true son or the boy he and his wife have raised as their..."
+    },
+    {
+      "id": "tt0099077",
+      "type": "movie",
+      "name": "Awakenings",
+      "poster": "https://images.metahub.space/poster/small/tt0099077/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0099077/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0099077/img",
+      "releaseInfo": "1991",
+      "imdbRating": "7.8",
+      "runtime": "120 min",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "description": "Dr. Sayer is a pioneering neurologist who wants to take a risk and give his patients who suffer from encephalitis a drug used for Parkinson's Disease. He tries it out on one man who miraculously wakes from his perpetual catatonic ..."
+    },
+    {
+      "id": "tt0132477",
+      "type": "movie",
+      "name": "October Sky",
+      "poster": "https://images.metahub.space/poster/small/tt0132477/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0132477/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0132477/img",
+      "releaseInfo": "1999",
+      "imdbRating": "7.8",
+      "runtime": "107 min",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "description": "The true story of Homer Hickam, a coal miner's son who was inspired by the first Sputnik launch to take up rocketry against his father's wishes."
+    },
+    {
+      "id": "tt1069238",
+      "type": "movie",
+      "name": "Departures",
+      "poster": "https://images.metahub.space/poster/small/tt1069238/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1069238/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1069238/img",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "runtime": "130 min",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Soon after buying an expensive cello, Daigo learns that his orchestra is disbanding. He moves back to his hometown with his wife, where he answers an ad for what Daigo thinks is a travel agency but is, in actuality, a mortuary."
+    },
+    {
+      "id": "tt0119177",
+      "type": "movie",
+      "name": "Gattaca",
+      "poster": "https://images.metahub.space/poster/small/tt0119177/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0119177/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0119177/img",
+      "releaseInfo": "1997",
+      "imdbRating": "7.7",
+      "runtime": "107 min",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Vincent, an \"In-Valid,\" assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation. However, a week before his mission, a murder marks Vincent as a suspect."
+    },
+    {
+      "id": "tt2350496",
+      "type": "movie",
+      "name": "The Lunchbox",
+      "poster": "https://images.metahub.space/poster/small/tt2350496/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2350496/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2350496/img",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "runtime": "104 min",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A mistaken delivery in Mumbai's famously efficient lunchbox delivery system connects a young housewife to an older man in the dusk of his life as they build a fantasy world together through notes in the lunchbox."
+    },
+    {
+      "id": "tt10633456",
+      "type": "movie",
+      "name": "Minari",
+      "poster": "https://images.metahub.space/poster/small/tt10633456/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt10633456/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10633456/img",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "runtime": "115 min",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A Korean American family moves to an Arkansas farm in search of its own American dream. Amidst the challenges of new life in the strange and rugged Ozarks, they discover the undeniable resilience of family and what really makes a ..."
+    },
+    {
+      "id": "tt0057565",
+      "type": "movie",
+      "name": "High and Low",
+      "poster": "https://images.metahub.space/poster/small/tt0057565/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0057565/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0057565/img",
+      "releaseInfo": "1963",
+      "imdbRating": "8.4",
+      "runtime": "142 min",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "An executive of a Yokohama shoe company becomes a victim of extortion when his chauffeur's son is kidnapped by mistake and held for ransom."
+    },
+    {
+      "id": "tt0454921",
+      "type": "movie",
+      "name": "The Pursuit of Happyness",
+      "poster": "https://images.metahub.space/poster/small/tt0454921/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0454921/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0454921/img",
+      "releaseInfo": "2006",
+      "imdbRating": "8.0",
+      "runtime": "117 min",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "description": "A struggling salesman takes custody of his son as he's poised to begin a life-changing professional career."
+    },
+    {
+      "id": "tt2258858",
+      "type": "movie",
+      "name": "Wadjda",
+      "poster": "https://images.metahub.space/poster/small/tt2258858/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt2258858/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2258858/img",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "runtime": "98 min",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "An enterprising Saudi girl signs on for her school's Koran recitation competition as a way to raise the remaining funds she needs in order to buy the green bicycle that has captured her interest."
+    },
+    {
+      "id": "tt0435434",
+      "type": "movie",
+      "name": "Swing Girls",
+      "poster": "https://images.metahub.space/poster/small/tt0435434/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0435434/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0435434/img",
+      "releaseInfo": "2004",
+      "imdbRating": "7.6",
+      "runtime": "105 min",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "description": "Follows delinquent and lazy school girls who, in their efforts to cut remedial summer math class, end up vitiating and replacing the school's brass band."
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://images.metahub.space/poster/small/tt0268978/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0268978/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0268978/img",
+      "releaseInfo": "2002",
+      "imdbRating": "8.2",
+      "runtime": "136 min",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "A mathematical genius, John Nash made an astonishing discovery early in his career and stood on the brink of international acclaim. But Nash soon found himself on a harrowing journey of self-discovery."
+    },
+    {
+      "id": "tt0191043",
+      "type": "movie",
+      "name": "The Color of Paradise",
+      "poster": "https://images.metahub.space/poster/small/tt0191043/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0191043/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0191043/img",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "runtime": "88 min",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "The story of Mohammed, a blind Iranian boy and his father, Hashem, who is always oscillating between accepting his son as he is and abandoning him, as he represents a burden for him, after the loss of his wife."
+    },
+    {
+      "id": "tt0298228",
+      "type": "movie",
+      "name": "Whale Rider",
+      "poster": "https://images.metahub.space/poster/small/tt0298228/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0298228/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0298228/img",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "runtime": "101 min",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "A contemporary story of love, rejection and triumph as a young Maori girl fights to fulfill a destiny her grandfather refuses to recognize."
+    },
+    {
+      "id": "tt0034583",
+      "type": "movie",
+      "name": "Casablanca",
+      "poster": "https://images.metahub.space/poster/small/tt0034583/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0034583/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0034583/img",
+      "releaseInfo": "1943",
+      "imdbRating": "8.5",
+      "runtime": "102 min",
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco."
+    },
+    {
+      "id": "tt7533152",
+      "type": "movie",
+      "name": "The Boy Who Harnessed the Wind",
+      "poster": "https://images.metahub.space/poster/small/tt7533152/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt7533152/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7533152/img",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "runtime": "113 min",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "description": "Against all the odds, a thirteen-year-old boy in Malawi invents an unconventional way to save his family and village from famine."
+    },
+    {
+      "id": "tt9214832",
+      "type": "movie",
+      "name": "Emma.",
+      "poster": "https://images.metahub.space/poster/small/tt9214832/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt9214832/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9214832/img",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7",
+      "runtime": "125 min",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "In 1800s England, a well-meaning but selfish young woman meddles in her friends' love lives."
+    },
+    {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatouille",
+      "poster": "https://images.metahub.space/poster/small/tt0382932/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0382932/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0382932/img",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "runtime": "111 min",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "A rat who can cook makes an unusual alliance with a young kitchen worker at a famous Paris restaurant."
+    }
+  ]
+}
