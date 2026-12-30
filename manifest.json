@@ -1,13 +1,14 @@
 {
   "id": "com.olinguyen.watchlist",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "My Watchlist",
   "description": "Personal curated movie watchlist for Nuvio TV",
   "resources": [
     "catalog"
   ],
   "types": [
-    "movie"
+    "movie",
+    "series"
   ],
   "idPrefixes": [
     "tt"
@@ -15,6 +16,11 @@
   "catalogs": [
     {
       "type": "movie",
+      "id": "watchlist",
+      "name": "My Watchlist"
+    },
+    {
+      "type": "series",
       "id": "watchlist",
       "name": "My Watchlist"
     }
